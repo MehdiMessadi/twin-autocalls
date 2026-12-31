@@ -1,0 +1,344 @@
+{
+ "test 1, twins": {
+  "pairs": 62,
+  "issuers": 9,
+  "extra_coupon_median": 2.05,
+  "extra_coupon_min": 1.45,
+  "extra_coupon_max": 3.05,
+  "extra_coupon_mean": 2.158,
+  "extra_coupon_mean_95": [
+   2.0887,
+   2.2383
+  ],
+  "by_maturity": {
+   "2 years": {
+    "pairs": 10,
+    "commission": 1.52,
+    "extra_coupon": 2.41
+   },
+   "3 years": {
+    "pairs": 29,
+    "commission": 2.0,
+    "extra_coupon": 2.13
+   },
+   "5 years": {
+    "pairs": 16,
+    "commission": 2.27,
+    "extra_coupon": 2.1
+   },
+   "10 years": {
+    "pairs": 7,
+    "commission": 3.5,
+    "extra_coupon": 2.03
+   }
+  },
+  "share_of_commission_in_the_value": 0.905
+ },
+ "test 2, models against banks": {
+  "up to 3.1 years": {
+   "pairs": 39,
+   "bank_mean": 0.773,
+   "flat": {
+    "mean": 1.036,
+    "bias_pct": 34.9,
+    "bias_95": [
+     31.293,
+     38.3767
+    ],
+    "abs_error_pct": 34.9,
+    "abs_error_units": 0.263,
+    "corr": 0.87
+   },
+   "local": {
+    "mean": 0.76,
+    "bias_pct": -1.2,
+    "bias_95": [
+     -3.7009,
+     1.0439
+    ],
+    "abs_error_pct": 6.7,
+    "abs_error_units": 0.051,
+    "corr": 0.86
+   },
+   "lsv": {
+    "mean": 0.861,
+    "bias_pct": 11.8,
+    "bias_95": [
+     8.9593,
+     14.5659
+    ],
+    "abs_error_pct": 12.2,
+    "abs_error_units": 0.092,
+    "corr": 0.87
+   },
+   "bias_pct_by_indices (not in the plan)": {
+    "1": {
+     "flat": 34.2,
+     "local": -3.8,
+     "lsv": 5.2
+    },
+    "2": {
+     "flat": 35.3,
+     "local": -0.3,
+     "lsv": 13.7
+    },
+    "3": {
+     "flat": 27.0,
+     "local": -5.9,
+     "lsv": 7.6
+    }
+   },
+   "local_closer_than_lsv": 27,
+   "lsv_abs_minus_local_abs_95": [
+    2.9459,
+    7.7494
+   ]
+  },
+  "2 years or less": {
+   "pairs": 10,
+   "bank_mean": 0.608,
+   "flat": {
+    "mean": 0.814,
+    "bias_pct": 35.3,
+    "bias_95": [
+     27.3219,
+     42.3193
+    ],
+    "abs_error_pct": 35.3,
+    "abs_error_units": 0.206,
+    "corr": 0.91
+   },
+   "local": {
+    "mean": 0.595,
+    "bias_pct": -1.4,
+    "bias_95": [
+     -5.7553,
+     1.8573
+    ],
+    "abs_error_pct": 7.0,
+    "abs_error_units": 0.038,
+    "corr": 0.9
+   },
+   "lsv": {
+    "mean": 0.66,
+    "bias_pct": 9.8,
+    "bias_95": [
+     3.9249,
+     14.7507
+    ],
+    "abs_error_pct": 9.8,
+    "abs_error_units": 0.052,
+    "corr": 0.9
+   },
+   "bias_pct_by_indices (not in the plan)": {
+    "1": {
+     "flat": 31.9,
+     "local": -3.2,
+     "lsv": 5.0
+    },
+    "2": {
+     "flat": 41.7,
+     "local": 1.9,
+     "lsv": 16.4
+    },
+    "3": {
+     "flat": 27.0,
+     "local": -5.9,
+     "lsv": 7.6
+    }
+   },
+   "local_closer_than_lsv": 6,
+   "lsv_abs_minus_local_abs_95": [
+    -1.7069,
+    5.8795
+   ]
+  }
+ },
+ "test 2, average level removed (not in the plan)": {
+  "flat": 6.1,
+  "local": 6.3,
+  "lsv": 6.5,
+  "same number for all notes": 13.7,
+  "average of the notes of the same length": 8.6,
+  "flat_minus_local_95": [
+   -1.3635,
+   0.9029
+  ],
+  "lsv_minus_local_95": [
+   -0.5256,
+   0.8887
+  ],
+  "corr_on_3_year_twins": {
+   "pairs": 29,
+   "flat": 0.29,
+   "local": 0.31,
+   "lsv": 0.4
+  }
+ },
+ "test 3, coupon against risk": {
+  "notes": 121,
+  "flat": {
+   "slope_direct": 0.707,
+   "direct_95": [
+    0.6021,
+    0.8035
+   ],
+   "slope_reverse": 1.114,
+   "reverse_95": [
+    0.8719,
+    1.4466
+   ],
+   "commission_effect": -1.576,
+   "commission_95": [
+    -1.7951,
+    -1.3372
+   ],
+   "offered": 8.57,
+   "fair": 7.97,
+   "corr": 0.66
+  },
+  "local": {
+   "slope_direct": 0.554,
+   "direct_95": [
+    0.4559,
+    0.6538
+   ],
+   "slope_reverse": 0.945,
+   "reverse_95": [
+    0.779,
+    1.1728
+   ],
+   "commission_effect": -1.724,
+   "commission_95": [
+    -1.9395,
+    -1.467
+   ],
+   "offered": 8.57,
+   "fair": 13.07,
+   "corr": 0.59
+  },
+  "lsv": {
+   "slope_direct": 0.477,
+   "direct_95": [
+    0.3505,
+    0.5782
+   ],
+   "slope_reverse": 1.203,
+   "reverse_95": [
+    0.9373,
+    1.6604
+   ],
+   "commission_effect": -1.793,
+   "commission_95": [
+    -2.0325,
+    -1.48
+   ],
+   "offered": 8.57,
+   "fair": 12.21,
+   "corr": 0.43
+  }
+ },
+ "value against the bank": {
+  "bank": 97.79,
+  "issue_price": 100,
+  "flat": {
+   "mean": 100.55,
+   "minus_bank": 2.76,
+   "abs_error": 2.77,
+   "abs_error_after_one_constant": 0.95,
+   "corr": 0.47,
+   "by_indices": {
+    "1": 2.37,
+    "2": 3.06,
+    "3": 2.8
+   }
+  },
+  "local": {
+   "mean": 97.29,
+   "minus_bank": -0.5,
+   "abs_error": 0.78,
+   "abs_error_after_one_constant": 0.67,
+   "corr": 0.75,
+   "by_indices": {
+    "1": -0.08,
+    "2": -0.55,
+    "3": -0.87
+   }
+  },
+  "lsv": {
+   "mean": 97.56,
+   "minus_bank": -0.23,
+   "abs_error": 1.07,
+   "abs_error_after_one_constant": 1.07,
+   "corr": 0.72,
+   "by_indices": {
+    "1": 1.01,
+    "2": -0.25,
+    "3": -1.42
+   }
+  }
+ },
+ "value against the bank, one constant removed (not in the plan)": {
+  "flat": 0.95,
+  "local": 0.67,
+  "lsv": 1.07,
+  "same number for all notes": 0.9,
+  "flat_minus_local_95": [
+   0.1096,
+   0.4787
+  ],
+  "lsv_minus_local_95": [
+   0.3097,
+   0.4776
+  ],
+  "one index only": {
+   "flat": 1.01,
+   "local": 0.57,
+   "lsv": 0.52
+  }
+ },
+ "funding and correlation": {
+  "single_index": {
+   "count": 39.0,
+   "25%": -0.65,
+   "50%": -0.23,
+   "75%": 0.26
+  },
+  "several_indices_with_past_correlation": {
+   "count": 85.0,
+   "25%": -1.6,
+   "50%": -0.94,
+   "75%": -0.24
+  },
+  "implied_correlation": {
+   "notes": 85,
+   "solved": 65,
+   "past": 0.884,
+   "implied_median": 0.905,
+   "past_median_same_notes": 0.889
+  }
+ },
+ "what buyers received": {
+  "finished": 113,
+  "running": 11,
+  "states": {
+   "called": 107,
+   "capital back": 6
+  },
+  "life": 0.58,
+  "life_model": 0.82,
+  "gain": 4.73,
+  "gain_treasury": 1.38,
+  "gain_spy": 11.55,
+  "model_called": 77.8,
+  "model_loss": 11.8,
+  "per_year": 8.2,
+  "per_year_treasury": 2.39,
+  "per_year_spy": 20.0
+ },
+ "cost per year of expected life": {
+  "median": 2.45,
+  "low": 0.95,
+  "high": 4.8
+ }
+}

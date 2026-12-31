@@ -1,0 +1,112 @@
+number,before,after
+"test 2, models against banks / up to 3.1 years / flat / bias_pct",34.8,34.9
+"test 2, models against banks / up to 3.1 years / flat / bias_95 / low",31.2853,31.293
+"test 2, models against banks / up to 3.1 years / flat / bias_95 / high",38.3528,38.3767
+"test 2, models against banks / up to 3.1 years / flat / abs_error_pct",34.8,34.9
+"test 2, models against banks / up to 3.1 years / local / bias_95 / low",-3.737,-3.7009
+"test 2, models against banks / up to 3.1 years / local / bias_95 / high",1.0076,1.0439
+"test 2, models against banks / up to 3.1 years / local / abs_error_pct",6.8,6.7
+"test 2, models against banks / up to 3.1 years / local / abs_error_units",0.052,0.051
+"test 2, models against banks / up to 3.1 years / lsv / bias_95 / low",8.9016,8.9593
+"test 2, models against banks / up to 3.1 years / lsv / bias_95 / high",14.5621,14.5659
+"test 2, models against banks / up to 3.1 years / bias_pct_by_indices (not in the plan) / 1 / flat",33.9,34.2
+"test 2, models against banks / up to 3.1 years / bias_pct_by_indices (not in the plan) / 1 / local",-4.0,-3.8
+"test 2, models against banks / up to 3.1 years / bias_pct_by_indices (not in the plan) / 1 / lsv",5.0,5.2
+"test 2, models against banks / up to 3.1 years / bias_pct_by_indices (not in the plan) / 2 / flat",35.4,35.3
+"test 2, models against banks / up to 3.1 years / bias_pct_by_indices (not in the plan) / 2 / lsv",13.8,13.7
+"test 2, models against banks / up to 3.1 years / bias_pct_by_indices (not in the plan) / 3 / flat",26.3,27.0
+"test 2, models against banks / up to 3.1 years / bias_pct_by_indices (not in the plan) / 3 / local",-6.6,-5.9
+"test 2, models against banks / up to 3.1 years / bias_pct_by_indices (not in the plan) / 3 / lsv",6.9,7.6
+"test 2, models against banks / up to 3.1 years / lsv_abs_minus_local_abs_95 / low",2.8313,2.9459
+"test 2, models against banks / up to 3.1 years / lsv_abs_minus_local_abs_95 / high",7.7126,7.7494
+"test 2, models against banks / 2 years or less / flat / mean",0.813,0.814
+"test 2, models against banks / 2 years or less / flat / bias_pct",35.2,35.3
+"test 2, models against banks / 2 years or less / flat / bias_95 / low",27.0512,27.3219
+"test 2, models against banks / 2 years or less / flat / bias_95 / high",42.1975,42.3193
+"test 2, models against banks / 2 years or less / flat / abs_error_pct",35.2,35.3
+"test 2, models against banks / 2 years or less / flat / abs_error_units",0.205,0.206
+"test 2, models against banks / 2 years or less / local / mean",0.594,0.595
+"test 2, models against banks / 2 years or less / local / bias_pct",-1.6,-1.4
+"test 2, models against banks / 2 years or less / local / bias_95 / low",-6.1168,-5.7553
+"test 2, models against banks / 2 years or less / local / bias_95 / high",1.8095,1.8573
+"test 2, models against banks / 2 years or less / local / abs_error_pct",7.1,7.0
+"test 2, models against banks / 2 years or less / local / abs_error_units",0.039,0.038
+"test 2, models against banks / 2 years or less / lsv / mean",0.659,0.66
+"test 2, models against banks / 2 years or less / lsv / bias_pct",9.7,9.8
+"test 2, models against banks / 2 years or less / lsv / bias_95 / low",3.6908,3.9249
+"test 2, models against banks / 2 years or less / lsv / bias_95 / high",14.7538,14.7507
+"test 2, models against banks / 2 years or less / lsv / abs_error_pct",9.7,9.8
+"test 2, models against banks / 2 years or less / lsv / abs_error_units",0.051,0.052
+"test 2, models against banks / 2 years or less / lsv / corr",0.89,0.9
+"test 2, models against banks / 2 years or less / bias_pct_by_indices (not in the plan) / 1 / flat",31.5,31.9
+"test 2, models against banks / 2 years or less / bias_pct_by_indices (not in the plan) / 1 / local",-3.5,-3.2
+"test 2, models against banks / 2 years or less / bias_pct_by_indices (not in the plan) / 1 / lsv",4.6,5.0
+"test 2, models against banks / 2 years or less / bias_pct_by_indices (not in the plan) / 2 / flat",42.0,41.7
+"test 2, models against banks / 2 years or less / bias_pct_by_indices (not in the plan) / 2 / local",2.2,1.9
+"test 2, models against banks / 2 years or less / bias_pct_by_indices (not in the plan) / 2 / lsv",16.7,16.4
+"test 2, models against banks / 2 years or less / bias_pct_by_indices (not in the plan) / 3 / flat",26.3,27.0
+"test 2, models against banks / 2 years or less / bias_pct_by_indices (not in the plan) / 3 / local",-6.6,-5.9
+"test 2, models against banks / 2 years or less / bias_pct_by_indices (not in the plan) / 3 / lsv",6.9,7.6
+"test 2, models against banks / 2 years or less / lsv_abs_minus_local_abs_95 / low",-2.4345,-1.7069
+"test 2, models against banks / 2 years or less / lsv_abs_minus_local_abs_95 / high",5.9595,5.8795
+"test 2, average level removed (not in the plan) / flat",6.2,6.1
+"test 2, average level removed (not in the plan) / local",6.4,6.3
+"test 2, average level removed (not in the plan) / lsv",6.6,6.5
+"test 2, average level removed (not in the plan) / flat_minus_local_95 / low",-1.3591,-1.3635
+"test 2, average level removed (not in the plan) / flat_minus_local_95 / high",0.8517,0.9029
+"test 2, average level removed (not in the plan) / lsv_minus_local_95 / low",-0.5345,-0.5256
+"test 2, average level removed (not in the plan) / lsv_minus_local_95 / high",0.9142,0.8887
+"test 2, average level removed (not in the plan) / corr_on_3_year_twins / local",0.3,0.31
+"test 3, coupon against risk / flat / slope_direct",0.711,0.707
+"test 3, coupon against risk / flat / direct_95 / low",0.6069,0.6021
+"test 3, coupon against risk / flat / direct_95 / high",0.8082,0.8035
+"test 3, coupon against risk / flat / slope_reverse",1.111,1.114
+"test 3, coupon against risk / flat / reverse_95 / high",1.442,1.4466
+"test 3, coupon against risk / flat / commission_effect",-1.572,-1.576
+"test 3, coupon against risk / flat / commission_95 / low",-1.7903,-1.7951
+"test 3, coupon against risk / flat / commission_95 / high",-1.3343,-1.3372
+"test 3, coupon against risk / flat / fair",7.98,7.97
+"test 3, coupon against risk / local / slope_direct",0.553,0.554
+"test 3, coupon against risk / local / direct_95 / low",0.4557,0.4559
+"test 3, coupon against risk / local / direct_95 / high",0.6515,0.6538
+"test 3, coupon against risk / local / slope_reverse",0.943,0.945
+"test 3, coupon against risk / local / reverse_95 / low",0.7786,0.779
+"test 3, coupon against risk / local / reverse_95 / high",1.1702,1.1728
+"test 3, coupon against risk / local / commission_effect",-1.721,-1.724
+"test 3, coupon against risk / local / commission_95 / low",-1.9356,-1.9395
+"test 3, coupon against risk / local / commission_95 / high",-1.461,-1.467
+"test 3, coupon against risk / lsv / slope_direct",0.476,0.477
+"test 3, coupon against risk / lsv / direct_95 / low",0.3496,0.3505
+"test 3, coupon against risk / lsv / direct_95 / high",0.5761,0.5782
+"test 3, coupon against risk / lsv / slope_reverse",1.199,1.203
+"test 3, coupon against risk / lsv / reverse_95 / low",0.9368,0.9373
+"test 3, coupon against risk / lsv / reverse_95 / high",1.6548,1.6604
+"test 3, coupon against risk / lsv / commission_effect",-1.79,-1.793
+"test 3, coupon against risk / lsv / commission_95 / low",-2.0301,-2.0325
+"test 3, coupon against risk / lsv / commission_95 / high",-1.475,-1.48
+value against the bank / local / abs_error_after_one_constant,0.68,0.67
+value against the bank / local / by_indices / 3,-0.86,-0.87
+value against the bank / lsv / abs_error,1.08,1.07
+value against the bank / lsv / by_indices / 1,1.02,1.01
+value against the bank / lsv / by_indices / 2,-0.26,-0.25
+value against the bank / lsv / by_indices / 3,-1.41,-1.42
+"value against the bank, one constant removed (not in the plan) / local",0.68,0.67
+"value against the bank, one constant removed (not in the plan) / flat_minus_local_95 / low",0.0988,0.1096
+"value against the bank, one constant removed (not in the plan) / lsv_minus_local_95 / low",0.3089,0.3097
+"value against the bank, one constant removed (not in the plan) / one index only / flat",1.02,1.01
+"value against the bank, one constant removed (not in the plan) / one index only / local",0.58,0.57
+funding and correlation / single_index / 25%,-0.64,-0.65
+funding and correlation / single_index / 75%,0.32,0.26
+funding and correlation / several_indices_with_past_correlation / 25%,-1.58,-1.6
+funding and correlation / several_indices_with_past_correlation / 50%,-0.92,-0.94
+funding and correlation / implied_correlation / implied_median,0.908,0.905
+cost per year of expected life / high,4.81,4.8
+example Citigroup 6 May 2020 / price of note A / flat,101.59,101.63
+example Citigroup 6 May 2020 / price of note A / local,97.49,97.52
+example Citigroup 6 May 2020 / price of note A / lsv,98.84,98.87
+example Citigroup 6 May 2020 / B / flat,0.914,0.911
+example Citigroup 6 May 2020 / B / local,0.695,0.693
+example Citigroup 6 May 2020 / B / lsv,0.733,0.732
+surfaces / average fit error,0.2443,0.2451
+finite differences / average gap,0.0329,0.0326
+finite differences / largest gap,0.083,0.0823
